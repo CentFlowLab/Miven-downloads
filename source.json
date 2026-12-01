@@ -15,6 +15,15 @@
       "versions": [
         {
           "version": "0.1.25",
+          "buildVersion": "36",
+          "date": "2026-12-01",
+          "localizedDescription": "Compilação 36. Atualiza por cima da instalação existente e mantém os dados locais.",
+          "downloadURL": "https://github.com/CentFlowLab/Miven-downloads/releases/download/sideload-build-36/centflow-unsigned.ipa",
+          "size": 23249960,
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.1.25",
           "buildVersion": "35",
           "date": "2026-12-01",
           "localizedDescription": "Compilação 35. Atualiza por cima da instalação existente e mantém os dados locais.",
@@ -78,8 +87,8 @@
         }
       ],
       "version": "0.1.25",
-      "downloadURL": "https://github.com/CentFlowLab/Miven-downloads/releases/download/sideload-build-35/centflow-unsigned.ipa",
-      "size": 23249720
+      "downloadURL": "https://github.com/CentFlowLab/Miven-downloads/releases/download/sideload-build-36/centflow-unsigned.ipa",
+      "size": 23249960
     }
   ],
   "news": []
