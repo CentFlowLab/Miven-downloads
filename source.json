@@ -17,7 +17,7 @@
           "version": "0.1.25",
           "buildVersion": "41",
           "date": "2026-12-07",
-          "localizedDescription": "Compilação 41. Atualiza por cima da instalação existente e mantém os dados locais.",
+          "localizedDescription": "- Movimentos do banco classificados sozinhos pela categoria que costumas usar para esse comerciante, com «Desfazer» na lista.\n- Transferências entre as tuas contas juntadas sozinhas quando não há dúvida (mesmo dia, mesmo valor), também com «Desfazer».\n- Pagamento do cartão de crédito proposto na revisão («É o pagamento do cartão X?»), para não contar duas vezes.\n- Saldo dos cartões de crédito ligados ao banco passa a mostrar a dívida.\n- «Não é transferência» vale em todos os teus aparelhos.\n- «Disponível» no Início deixa de contar as contas de investimento.\n- Veículos: apagar a despesa de uma revisão desfaz a revisão; leituras de km abaixo das da viatura ficam assinaladas.\n- Novo: lembretes no telemóvel dos prazos do seguro, inspeção, IUC e manutenção (ligar em Definições → Movimentos).\n- Lista de veículos mais clara e botões de apagar destacados.",
           "downloadURL": "https://github.com/CentFlowLab/Miven-downloads/releases/download/sideload-build-41/centflow-unsigned.ipa",
           "size": 23883022,
           "minOSVersion": "16.4"
